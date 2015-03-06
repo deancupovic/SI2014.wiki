@@ -6,4 +6,4 @@ Ovo je wiki SI ETF SA 2014
 
 primjer fajla sa repozitorija:
 
-[primjer.txt](https://github.com/deancupovic/SI2014/blob/master/primjer.txt)
+[primjer.txt](https://raw.githubusercontent.com/deancupovic/SI2014/master/primjer.txt)
